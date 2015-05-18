@@ -1,0 +1,1 @@
+CDPRED, the first of the companies which today belong to the CD PROJEKT Group, was founded in 1994 by Marcin Iwiński and Michał Kiciński. The company, originally named CD Projekt, focused on publishing software on CDs imported from the United States as an authorized distributor of American Laser Games. 
